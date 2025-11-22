@@ -1,0 +1,5 @@
+{
+  "name": "StudioStyle: Hairstyle Grid Generator",
+  "description": "Generate a 3x3 grid of professional hairstyle variations from a single photo using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
